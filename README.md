@@ -4,15 +4,16 @@ Predicts the median house value of California districts (California Housing, 20,
 
 ## Run
     pip install -r requirements.txt
-    python train.py
-    python predict.py
+    Run all cells in project3.ipynb
     mlflow ui --backend-store-uri sqlite:///mlflow.db
 
 Then open http://127.0.0.1:5000
 
 ## Files
-- train.py: data, model, tuning, tracking, test score
-- predict.py: loads the logged model and predicts
+- project3.ipynb: data loading, splits, scaling, HouseNet model, Optuna tuning, MLflow tracking, test evaluation, loss curves, and live predictions
+- california_housing.csv: dataset (20,640 rows, 8 features + MedHouseVal)
+- index.html: static web app (open locally in a browser or deploy on Vercel)
+- export.py: regenerates index.html from best_model.pt, scaler.joblib, and loss_curves.png
 
 ## Results
 - Tuning: 15 Optuna runs, 40 epochs each
@@ -22,7 +23,7 @@ Then open http://127.0.0.1:5000
 - Best batch size: 128
 - Best hidden size: 128
 - Best dropout: 0.008
-- Test RMSE: 0.495 (about $49,500)
+- Test RMSE: 0.495 (about $49,540)
 
 ## Web page
-Run python app.py, then open http://127.0.0.1:8000
+Open index.html directly in any browser (or deploy on Vercel).
