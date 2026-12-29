@@ -27,3 +27,4 @@ Then open http://127.0.0.1:5000
 
 ## Web page
 Open index.html directly in any browser (or deploy on Vercel).
+
