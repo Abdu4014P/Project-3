@@ -2,7 +2,7 @@
 
 Predicts the median house value of California districts (California Housing, 20,640 rows, 8 features).
 
-## Run
+## How to Run
     pip install -r requirements.txt
     Run all cells in project3.ipynb
     mlflow ui --backend-store-uri sqlite:///mlflow.db
